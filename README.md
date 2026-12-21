@@ -13,3 +13,4 @@ nvcc -arch=sm_86 src/hello.cu -o build/hello && ./build/hello
 | :--- | :--- |
 | `src/hello.cu` | First kernel: blocks, threads, no ordering between blocks |
 | `src/warps.cu` | How a 40-thread block is split into 32-thread warps |
+| `src/index.cu` | Global thread index, block count rounded up, bounds check |
